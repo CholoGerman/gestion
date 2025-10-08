@@ -1,0 +1,11 @@
+C:\Users\Alumno\source\repos\Practica\LasClases\bin\Debug\net8.0\LasClases.deps.json
+C:\Users\Alumno\source\repos\Practica\LasClases\bin\Debug\net8.0\LasClases.dll
+C:\Users\Alumno\source\repos\Practica\LasClases\bin\Debug\net8.0\LasClases.pdb
+C:\Users\Alumno\source\repos\Practica\LasClases\obj\Debug\net8.0\LasClases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\source\repos\Practica\LasClases\obj\Debug\net8.0\LasClases.AssemblyInfoInputs.cache
+C:\Users\Alumno\source\repos\Practica\LasClases\obj\Debug\net8.0\LasClases.AssemblyInfo.cs
+C:\Users\Alumno\source\repos\Practica\LasClases\obj\Debug\net8.0\LasClases.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\source\repos\Practica\LasClases\obj\Debug\net8.0\LasClases.dll
+C:\Users\Alumno\source\repos\Practica\LasClases\obj\Debug\net8.0\refint\LasClases.dll
+C:\Users\Alumno\source\repos\Practica\LasClases\obj\Debug\net8.0\LasClases.pdb
+C:\Users\Alumno\source\repos\Practica\LasClases\obj\Debug\net8.0\ref\LasClases.dll
